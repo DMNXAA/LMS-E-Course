@@ -1,0 +1,27 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#6309
+    [34mall[39m: [
+      [34;4mApp\Models\User[39;24m {#6313
+        [34mid[39m: [35m1[39m,
+        [34mname[39m: "[32mAdministrator[39m",
+        [34memail[39m: "[32madmin@contoh.com[39m",
+        [34memail_verified_at[39m: [36mnull[39m,
+        #[33mpassword[39m: "[32m$2y$12$jjWCtiGvbz/GW9Eqwpg8iOiHEJpWWvkX6KTP8xCfqnbyieNPv57iO[39m",
+        #[33mremember_token[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2025-08-07 06:59:15[39m",
+        [34mupdated_at[39m: "[32m2025-08-07 06:59:15[39m",
+        [34mrole[39m: "[32madmin[39m",
+      },
+      [34;4mApp\Models\User[39;24m {#6314
+        [34mid[39m: [35m2[39m,
+        [34mname[39m: "[32mAdministrator[39m",
+        [34memail[39m: "[32madmin@example.com[39m",
+        [34memail_verified_at[39m: [36mnull[39m,
+        #[33mpassword[39m: "[32m$2y$12$kzVYp5nDRFEpDYBWKHgWSOwm8rA2nBJttx3f6kEBqVZuAXhmwRuSy[39m",
+        #[33mremember_token[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2025-08-07 06:59:59[39m",
+        [34mupdated_at[39m: "[32m2025-08-07 06:59:59[39m",
+        [34mrole[39m: "[32madmin[39m",
+      },
+    ],
+  }
+

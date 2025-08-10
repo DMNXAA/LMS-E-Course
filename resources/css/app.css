@@ -1,0 +1,27 @@
+/* Tailwind directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🎨 Kustom CSS tambahan */
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+.btn i {
+    margin-right: 4px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
+
+.navbar .btn-outline-light:hover {
+    background-color: #ffffff22;
+}

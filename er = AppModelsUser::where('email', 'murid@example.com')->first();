@@ -1,0 +1,11 @@
+[90m= [39m[34;4mApp\Models\Kursus[39;24m {#6310
+    [34mid[39m: [35m1[39m,
+    [34mjudul[39m: "[32mrere[39m",
+    [34mkategori[39m: "[32mref[39m",
+    [34mdurasi[39m: "[32mer[39m",
+    [34mharga[39m: "[32m1324235[39m",
+    [34mstatus[39m: "[32maktif[39m",
+    [34mcreated_at[39m: "[32m2025-07-30 03:02:18[39m",
+    [34mupdated_at[39m: "[32m2025-07-30 03:02:18[39m",
+  }
+
